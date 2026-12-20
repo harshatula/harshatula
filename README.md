@@ -12,7 +12,7 @@ Mobile & Web Developer building cross-platform applications with **React Native*
 
 | Project | Description | Stack | Links |
 | --- | --- | --- | --- |
-| [**Smart Maps**](https://github.com/harshatula/smart-maps) | Satellite-first directions map that renders live arrival-hour weather color-coded along the route (Clear / Cloudy / Rain / Severe), calibrated Drive/Bike/Walk ETAs, and RainViewer radar. | Next.js 15, React 19, TypeScript, Leaflet, OSRM, Open-Meteo | [Source](https://github.com/harshatula/smart-maps) |
+| [**Smart Maps**](https://github.com/harshatula/smart-maps) | Satellite-first directions map with traffic-style weather along the route, best departure window scoring, rider-aware advisories, shareable URLs, calibrated Drive/Bike/Walk ETAs, and RainViewer radar. | Next.js 15, React 19, TypeScript, Leaflet, OSRM, Open-Meteo | [Source](https://github.com/harshatula/smart-maps) |
 | [**Attendance Tracker (Attendify)**](https://github.com/harshatula/Attendance-Tracker) | Cross-platform student attendance tracker with weighted Class/Lab slots, Safe/Critical Zone planner, Holiday Mode, Saturday Mirrors, and per-user Firestore sync. | Expo, React Native, React Native Web, Firebase Auth, Cloud Firestore | [Live App](https://harshatula.github.io/Attendance-Tracker/) · [Source](https://github.com/harshatula/Attendance-Tracker) |
 | [**Portfolio**](https://github.com/harshatula/portfolio) | Interactive bilingual (English / Telugu) portfolio with cylindrical 3D depth parallax, lazy-loaded radar chart, and automated GitHub Pages deployment. | React, TypeScript, Vite, Tailwind CSS, Motion, Recharts | [Live Site](https://harshatula.github.io/portfolio/) · [Source](https://github.com/harshatula/portfolio) |
 
