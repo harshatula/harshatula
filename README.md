@@ -3,7 +3,7 @@
 Mobile & Web Developer building cross-platform applications with **React Native**, **Expo**, **React**, **TypeScript**, and **Firebase** — focused on clean engineering, deterministic logic, and responsive UI.
 
 - **Portfolio:** [harshatula.github.io/portfolio](https://harshatula.github.io/portfolio/)
-- **LinkedIn:** [linkedin.com/in/harsha-pranay-tula-785b533b4](https://www.linkedin.com/in/harsha-pranay-tula-785b533b4/)
+- **LinkedIn:** [linkedin.com/in/harsha-pranay-tula](https://www.linkedin.com/in/harsha-pranay-tula/)
 - **Email:** [harshapranaytula@gmail.com](mailto:harshapranaytula@gmail.com)
 
 ---
